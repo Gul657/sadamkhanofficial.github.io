@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #1f2933;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 600;
+}
+
+header p {
+  margin-top: 10px;
+  color: #cbd5e1;
+}
+
+/* Sections */
+section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+/* Skills */
+.skills {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.skills li {
+  background: white;
+  padding: 12px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+/* Box */
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Links */
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #e5e7eb;
+  padding: 20px;
+  margin-top: 50px;
+}
